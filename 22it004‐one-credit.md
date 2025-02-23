@@ -16,4 +16,8 @@ first git init:
 perform add and commit commands:
 ![Screenshot 2025-02-23 125747](https://github.com/user-attachments/assets/a5fb9a9c-9bd8-48a1-aea8-ecf63b13878b)
 
+git log and git branch
+![Screenshot 2025-02-23 142813](https://github.com/user-attachments/assets/7eac246d-aa39-42e0-8b02-e80ce483f3d6)
+
+
 
