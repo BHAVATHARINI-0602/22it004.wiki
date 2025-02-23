@@ -20,4 +20,8 @@ git log and git branch
 ![Screenshot 2025-02-23 142813](https://github.com/user-attachments/assets/7eac246d-aa39-42e0-8b02-e80ce483f3d6)
 
 
+added git remote 
+git branch and git push
+
+![Screenshot 2025-02-23 144511](https://github.com/user-attachments/assets/27454243-4a61-439d-842c-18c0efac972c)
 
