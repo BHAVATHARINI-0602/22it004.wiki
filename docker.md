@@ -106,11 +106,13 @@ docker run
 **DAY 3**
 ** DOCKER FILE**
 
-![Screenshot 2025-03-02 113304](https://github.com/user-attachments/assets/3f1f185d-495b-46d4-bfc7-5bf33c4e606c)
+![image](https://github.com/user-attachments/assets/4af89891-fa2c-4b3b-b139-27987a65d483)
+
 
 **docker images**
 
-![image](https://github.com/user-attachments/assets/ccbeab0e-9fe0-4309-a2c1-70d21213f7e4)
+![image](https://github.com/user-attachments/assets/8a595544-4b28-478e-9656-7edde3658385)
+
 
 
 **docker login**
