@@ -122,3 +122,8 @@ docker run
 
 **docker push**
 ![image](https://github.com/user-attachments/assets/f3a7d870-cd0a-4e92-92db-da3e17c0ba80)
+  
+**DOCKER COMPOSE**
+![image](https://github.com/user-attachments/assets/ff0df99d-bb55-4978-a1c7-93487fe7fea4)
+![Screenshot 2025-03-02 145606](https://github.com/user-attachments/assets/49f26408-26eb-41e3-b003-a6c747712a2b)
+
