@@ -101,9 +101,18 @@ docker run
 * FROM- create a new build stage from a base image
 * LABEL - add metadata to an image
 
+
+
+**DAY 3**
 ** DOCKER FILE**
 
 ![Screenshot 2025-03-02 113304](https://github.com/user-attachments/assets/3f1f185d-495b-46d4-bfc7-5bf33c4e606c)
 
+**docker images**
+![image](https://github.com/user-attachments/assets/ccbeab0e-9fe0-4309-a2c1-70d21213f7e4)
+
+
+**docker login**
+![image](https://github.com/user-attachments/assets/985a1d82-198b-447c-b206-e71b1e870410)
 
 
