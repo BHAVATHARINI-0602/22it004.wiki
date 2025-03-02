@@ -120,3 +120,5 @@ docker run
 ![image](https://github.com/user-attachments/assets/985a1d82-198b-447c-b206-e71b1e870410)
 
 
+**docker push**
+![image](https://github.com/user-attachments/assets/f3a7d870-cd0a-4e92-92db-da3e17c0ba80)
